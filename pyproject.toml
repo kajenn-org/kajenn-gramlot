@@ -25,9 +25,9 @@ classifiers = [
 ]
 
 dependencies = [
-    "kajenn>=0.8.0",
-    "gramlot>=0.3.35",
-    "kajenn-db[asqueel]>=0.1.0",
+    "kajenn>=0.11.0",
+    "gramlot>=0.7.2",
+    "kajenn-db[asqueel]>=0.12.0",
 ]
 
 [project.optional-dependencies]
